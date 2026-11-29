@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.pytest_cache/
+.mypy_cache/
+build/
+dist/
+*.egg-info/
+# Runtime and sensitive local data
+alert_sound.wav
+captured/*
+!captured/.gitkeep
+*.onnx
+*.faiss
+*.npy
+*.npz
+*.log
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
